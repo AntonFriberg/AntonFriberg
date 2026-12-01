@@ -2,7 +2,7 @@
 
 I am a Data engineer at [Axis Communications] from Lund, Sweden. In my daily work I navigate the full stack, from bare-metal hardware and vendor negotiations all the way up to ClickHouse, Dagster, and the data models on top.
 
-I get the same satisfaction benchmarking and designing a server as I do tuning a materialized view. The whole stack is the job.
+I get the same satisfaction working on low level optimization and designing a server as I do working on high level data schemas and platform architecture. I feel very comfortable working across the entire system and be responsible end-to-end.
 
 ---
 
