@@ -27,7 +27,7 @@ Always tweaking and improving personal [dotfiles] and Linux setup using Home Man
 
 ### Ask me about
 
-`ClickHouse` · `Dagster` · `Python` · `Kubernetes` · `Linux`
+`ClickHouse` · `Dagster` · `Python` · `Nix` · `Kubernetes` · `Linux`
 
 ### Reach me
 
