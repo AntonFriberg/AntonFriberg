@@ -16,7 +16,9 @@ hardware → virtualization → os → filesystem → containers → orchestrati
 
 ### What I'm working on
 
-Building a next-gen data platform at Axis using [ClickHouse], [Dagster], and [Superset] on [Kubernetes] — on-premise, bare-metal, the real thing.
+Building a next-gen data platform at Axis using [ClickHouse], [Dagster], and [Superset] on [Kubernetes] — on-premise, bare-metal, the fun and cost-effective way.
+
+Always tweaking and improving personal [dotfiles] and Linux setup using Home Manager written in functional language called Nix. 
 
 ### Currently reading
 
@@ -38,6 +40,7 @@ Building a next-gen data platform at Axis using [ClickHouse], [Dagster], and [Su
 [Dagster]: https://github.com/dagster-io/dagster
 [Superset]: https://github.com/apache/superset
 [Kubernetes]: https://github.com/kubernetes/kubernetes
+[dotfiles]: https://github.com/AntonFriberg/dotfiles
 [Designing Data-Intensive Applications]: https://www.oreilly.com/library/view/designing-data-intensive-applications/9781491903063/
 [Driving Data Quality with Data Contracts]: https://data-contracts.com/
 
